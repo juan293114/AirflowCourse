@@ -53,7 +53,7 @@ x-airflow-common:
   dns:
     - 8.8.8.8
     - 1.1.1.1
-  # build: .
+  build: .
   environment:
     &airflow-common-env
     AIRFLOW__CORE__EXECUTOR: LocalExecutor
